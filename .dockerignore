@@ -1,0 +1,17 @@
+.env
+.env.*
+
+.git/
+.gitignore
+.vscode/
+.idea/
+
+bin/
+*.exe
+*.bat
+*.sh
+log_build.txt
+
+*.md
+Dockerfile
+docker-compose*.yml
